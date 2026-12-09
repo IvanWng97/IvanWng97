@@ -29,7 +29,7 @@ jobs:
 
       # Light and dark, which README's <picture> picks between.
       - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&border_radius=18&bg_color=${{ steps.palette.outputs.light-sky-low }}&title_color=${{ steps.palette.outputs.light-accent }}&icon_color=${{ steps.palette.outputs.light-accent }}&text_color=${{ steps.palette.outputs.light-muted }}
@@ -37,7 +37,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate dark stats card
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&border_radius=18&bg_color=${{ steps.palette.outputs.dark-sky-low }}&title_color=${{ steps.palette.outputs.dark-accent }}&icon_color=${{ steps.palette.outputs.dark-accent }}&text_color=${{ steps.palette.outputs.dark-muted }}
